@@ -1,0 +1,17 @@
+## .NET
+bin/
+obj/
+*.user
+*.suo
+.vs/
+.vscode/
+.idea/
+TestResults/
+*.trx
+coverage*.xml
+
+## Local secrets and settings
+.env
+.env.*
+!.env.example
+appsettings.*.local.json

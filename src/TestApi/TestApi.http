@@ -1,0 +1,12 @@
+@host = http://localhost:5080
+
+GET {{host}}/health
+
+###
+POST {{host}}/api/todos
+Content-Type: application/json
+
+{ "title": "Try the API" }
+
+###
+GET {{host}}/api/todos
